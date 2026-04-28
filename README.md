@@ -5,8 +5,8 @@ premiepensionssystem, 1999–2026.
 
 ## Innehåll
 
-- **4 198 679 rader** fördelade på **1 929 fonder** (inkl. historiska)
-- Tidsspann: 1999-01-01 till 2026-04-27
+- **4 198 625 rader** fördelade på **1 929 fonder** (inkl. historiska)
+- Tidsspann: 1999-01-01 till 2026-03-31
 - Per rad: fondnummer, fondnamn, fondbolag, valuta, köp-/säljkurs 
   (både i fondvaluta och SEK), växelkurser
 - Indexerad på datum och fondnummer
