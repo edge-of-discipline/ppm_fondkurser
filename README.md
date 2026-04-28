@@ -1,16 +1,16 @@
 # PPM historiska fondkurser
 
 SQLite-databas med historiska fondkurser från Pensionsmyndighetens 
-premiepensionssystem, 1999–2025.
+premiepensionssystem, 1999–2026.
 
 ## Innehåll
 
-- **4 148 561 rader** fördelade på **1 923 fonder** (inkl. historiska)
-- Tidsspann: 1999-01-01 till 2025-09-30
+- **4 198 679 rader** fördelade på **1 929 fonder** (inkl. historiska)
+- Tidsspann: 1999-01-01 till 2026-04-27
 - Per rad: fondnummer, fondnamn, fondbolag, valuta, köp-/säljkurs 
   (både i fondvaluta och SEK), växelkurser
 - Indexerad på datum och fondnummer
-- ca 710 MB okomprimerad / 121 MB zippad
+- ca 1 147 MB okomprimerad / 165 MB zippad
 
 ## Ladda ner
 
